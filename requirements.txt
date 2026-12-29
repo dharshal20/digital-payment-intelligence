@@ -1,0 +1,11 @@
+pandas
+numpy
+matplotlib
+seaborn
+statsmodels
+scikit-learn
+openpyxl
+mysql-connector-python==8.0.33
+streamlit>=1.50
+plotly
+pytest

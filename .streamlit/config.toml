@@ -1,0 +1,28 @@
+[server]
+enableStaticServing = true
+
+[theme]
+base = "dark"
+primaryColor = "#7138C8"
+backgroundColor = "#090909"
+secondaryBackgroundColor = "#151515"
+textColor = "#F2F0F5"
+borderColor = "#292929"
+showWidgetBorder = true
+baseRadius = "0.5rem"
+greenColor = "#00C781"
+redColor = "#D7193F"
+font = "Montserrat"
+headingFont = "Montserrat"
+headingFontWeights = [800, 700, 700, 600, 600, 600]
+metricValueFontSize = "1.7rem"
+metricValueFontWeight = 700
+chartCategoricalColors = ["#7138C8", "#D946A6", "#00C781", "#087A50", "#D7193F", "#790D27"]
+dataframeBorderColor = "#292929"
+dataframeHeaderBackgroundColor = "#151515"
+
+[[theme.fontFaces]]
+family = "Montserrat"
+url = "app/static/Montserrat-Variable.ttf"
+style = "normal"
+weight = "100 900"

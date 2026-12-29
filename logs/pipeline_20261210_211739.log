@@ -1,0 +1,10 @@
+2026-12-10 21:17:39,418  INFO    Pipeline started
+2026-12-10 21:17:41,416  INFO    Extracted rbi_table45_jan2026.xlsx: 75 months (Nov 2019 to Jan 2026)
+2026-12-10 21:17:41,755  INFO    Extracted rbi_table45_sep2026.xlsx: 18 months (Apr 2025 to Sep 2026)
+2026-12-10 21:17:41,787  INFO      overlap with earlier data: 10 months, 0 columns revised by RBI
+2026-12-10 21:17:41,829  INFO    Validation passed: 83 months, 0 missing, 0 duplicates, 0 gaps
+2026-12-10 21:17:42,017  INFO    Wrote final.csv: 83 rows x 36 columns
+2026-12-10 21:17:42,053  INFO    Seasonal factors: strongest Oct, weakest May
+2026-12-10 21:17:46,486  INFO    Anomalies: 17 flagged months across 6 methods
+2026-12-10 21:17:46,525  INFO    Frozen forecast checksum OK. Scored on 8 real months: MAPE 1.68%, 8/8 inside 95% band
+2026-12-10 21:18:05,107  INFO    Pipeline finished OK. Latest month: Sep 2026. Log: pipeline_20261210_211739.log

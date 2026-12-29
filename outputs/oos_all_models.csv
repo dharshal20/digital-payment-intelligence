@@ -1,0 +1,9 @@
+model,oos_mape_%,bias_%(+over)
+Holt-Winters (mult.),0.9,0.9
+"SARIMA(0,1,1)(0,1,1,12)",1.68,1.68
+Linear trend (last 24m),2.52,2.19
+Drift (last 12m),2.63,2.4
+Holt damped,2.73,2.58
+"ARIMA(1,1,1)+drift",6.08,6.08
+Naive,6.74,-5.13
+Seasonal naive,19.14,-19.14

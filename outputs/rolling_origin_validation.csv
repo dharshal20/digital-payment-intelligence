@@ -1,0 +1,9 @@
+model,mean,median,max,count
+"SARIMA(0,1,1)(0,1,1,12)",2.6,2.55,4.78,11
+Holt damped,2.94,2.55,5.59,11
+Holt-Winters (mult.),3.0,2.79,7.59,11
+Drift (last 12m),3.12,2.56,7.06,11
+"ARIMA(1,1,1)+drift",4.12,3.66,7.58,11
+Linear trend (last 24m),4.35,4.13,6.99,11
+Naive,11.6,11.78,15.5,11
+Seasonal naive,31.82,32.81,39.43,11

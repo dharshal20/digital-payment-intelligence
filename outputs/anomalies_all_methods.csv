@@ -1,0 +1,18 @@
+method,date,status,gap_pct,z_score
+UPI,2020-04-01,Anomaly,-18.55,-7.75
+UPI,2022-04-01,Anomaly,10.53,3.62
+UPI,2022-05-01,Anomaly,10.85,3.73
+NEFT,2020-01-01,Watch,7.88,2.9
+NEFT,2020-04-01,Anomaly,-16.29,-6.94
+NEFT,2024-10-01,Watch,7.36,2.71
+IMPS,2020-04-01,Anomaly,-34.46,-8.3
+IMPS,2022-05-01,Watch,16.37,2.85
+Credit card,2020-04-01,Anomaly,-37.57,-9.11
+Credit card,2022-01-01,Watch,-12.61,-2.57
+Credit card,2022-05-01,Anomaly,20.06,3.59
+Debit card,2020-04-01,Anomaly,-29.52,-8.99
+Debit card,2022-04-01,Anomaly,18.98,4.47
+Debit card,2022-05-01,Anomaly,25.7,5.88
+Debit card,2022-06-01,Watch,10.9,2.66
+Debit card,2023-05-01,Watch,10.3,2.52
+Wallet,2020-04-01,Anomaly,-37.76,-7.34
